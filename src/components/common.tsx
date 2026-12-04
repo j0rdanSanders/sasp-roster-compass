@@ -163,7 +163,7 @@ export function RouteNotFound() {
   return (
     <EmptyState title="Record not found" text="It may have been removed, or you may not have access to it.">
       <Button asChild variant="secondary">
-        <Link to="/dashboard">Back to the dashboard</Link>
+        <Link to="/">Back to the start</Link>
       </Button>
     </EmptyState>
   );
